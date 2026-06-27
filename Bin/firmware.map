@@ -1,0 +1,243 @@
+
+Discarded input sections
+
+ .text          0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .data          0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .bss           0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .text          0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .data          0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .bss           0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .data.SystemCoreClock
+                0x00000000        0x4 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .rodata.AHBPrescTable
+                0x00000000       0x10 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .rodata.APBPrescTable
+                0x00000000        0x8 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .text.SystemCoreClockUpdate
+                0x00000000       0xe4 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .text          0x00000000       0x14 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+ .data          0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+ .bss           0x00000000        0x0 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+RAM              0x20000000         0x00005000         xrw
+FLASH            0x08000000         0x00010000         xr
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+LOAD C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+LOAD C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+                0x20005000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x00000200                _Min_Heap_Size = 0x200
+                0x00000400                _Min_Stack_Size = 0x400
+
+.isr_vector     0x08000000      0x10c
+                0x08000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x08000000      0x10c C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+                0x08000000                g_pfnVectors
+                0x0800010c                . = ALIGN (0x4)
+
+.text           0x0800010c       0xc0
+                0x0800010c                . = ALIGN (0x4)
+ *(.text)
+ *(.text*)
+ .text.delay    0x0800010c       0x22 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+                0x0800010c                delay
+ *fill*         0x0800012e        0x2 
+ .text.main     0x08000130       0x48 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+                0x08000130                main
+ .text.SystemInit
+                0x08000178        0xc C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+                0x08000178                SystemInit
+ .text.Reset_Handler
+                0x08000184       0x44 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+                0x08000184                Reset_Handler
+ .text.Default_Handler
+                0x080001c8        0x2 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+                0x080001c8                RTC_Alarm_IRQHandler
+                0x080001c8                EXTI2_IRQHandler
+                0x080001c8                DebugMon_Handler
+                0x080001c8                TIM1_CC_IRQHandler
+                0x080001c8                HardFault_Handler
+                0x080001c8                SysTick_Handler
+                0x080001c8                PVD_IRQHandler
+                0x080001c8                PendSV_Handler
+                0x080001c8                NMI_Handler
+                0x080001c8                EXTI3_IRQHandler
+                0x080001c8                EXTI0_IRQHandler
+                0x080001c8                I2C2_EV_IRQHandler
+                0x080001c8                UsageFault_Handler
+                0x080001c8                ADC1_2_IRQHandler
+                0x080001c8                SPI1_IRQHandler
+                0x080001c8                TAMPER_IRQHandler
+                0x080001c8                DMA1_Channel4_IRQHandler
+                0x080001c8                USART3_IRQHandler
+                0x080001c8                RTC_IRQHandler
+                0x080001c8                DMA1_Channel7_IRQHandler
+                0x080001c8                CAN1_RX1_IRQHandler
+                0x080001c8                TIM4_IRQHandler
+                0x080001c8                I2C1_EV_IRQHandler
+                0x080001c8                DMA1_Channel6_IRQHandler
+                0x080001c8                TIM3_IRQHandler
+                0x080001c8                RCC_IRQHandler
+                0x080001c8                TIM1_TRG_COM_IRQHandler
+                0x080001c8                DMA1_Channel1_IRQHandler
+                0x080001c8                Default_Handler
+                0x080001c8                EXTI15_10_IRQHandler
+                0x080001c8                EXTI9_5_IRQHandler
+                0x080001c8                SPI2_IRQHandler
+                0x080001c8                MemManage_Handler
+                0x080001c8                SVC_Handler
+                0x080001c8                DMA1_Channel5_IRQHandler
+                0x080001c8                EXTI4_IRQHandler
+                0x080001c8                USB_LP_CAN1_RX0_IRQHandler
+                0x080001c8                USB_HP_CAN1_TX_IRQHandler
+                0x080001c8                DMA1_Channel3_IRQHandler
+                0x080001c8                TIM1_UP_IRQHandler
+                0x080001c8                WWDG_IRQHandler
+                0x080001c8                TIM2_IRQHandler
+                0x080001c8                TIM1_BRK_IRQHandler
+                0x080001c8                EXTI1_IRQHandler
+                0x080001c8                USART2_IRQHandler
+                0x080001c8                I2C2_ER_IRQHandler
+                0x080001c8                DMA1_Channel2_IRQHandler
+                0x080001c8                CAN1_SCE_IRQHandler
+                0x080001c8                FLASH_IRQHandler
+                0x080001c8                BusFault_Handler
+                0x080001c8                USART1_IRQHandler
+                0x080001c8                I2C1_ER_IRQHandler
+                0x080001c8                USBWakeUp_IRQHandler
+ *(.glue_7)
+ .glue_7        0x080001ca        0x0 linker stubs
+ *(.glue_7t)
+ .glue_7t       0x080001ca        0x0 linker stubs
+ *(.eh_frame)
+ *(.init)
+ *(.fini)
+                0x080001cc                . = ALIGN (0x4)
+ *fill*         0x080001ca        0x2 
+                0x080001cc                _etext = .
+
+.vfp11_veneer   0x080001cc        0x0
+ .vfp11_veneer  0x080001cc        0x0 linker stubs
+
+.v4_bx          0x080001cc        0x0
+ .v4_bx         0x080001cc        0x0 linker stubs
+
+.iplt           0x080001cc        0x0
+ .iplt          0x080001cc        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+
+.rel.dyn        0x080001cc        0x0
+ .rel.iplt      0x080001cc        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+
+.rodata         0x080001cc        0x0
+                0x080001cc                . = ALIGN (0x4)
+ *(.rodata)
+ *(.rodata*)
+                0x080001cc                . = ALIGN (0x4)
+                0x080001cc                _sidata = LOADADDR (.data)
+
+.data           0x20000000        0x0 load address 0x080001cc
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _sdata = .
+ *(.data)
+ *(.data*)
+ *(.RamFunc)
+ *(.RamFunc*)
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _edata = .
+
+.igot.plt       0x20000000        0x0 load address 0x080001cc
+ .igot.plt      0x20000000        0x0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+                0x20000000                . = ALIGN (0x4)
+
+.bss            0x20000000        0x0 load address 0x080001cc
+                0x20000000                _sbss = .
+                0x20000000                __bss_start__ = _sbss
+ *(.bss)
+ *(.bss*)
+ *(COMMON)
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _ebss = .
+                0x20000000                __bss_end__ = _ebss
+
+._user_heap_stack
+                0x20000000      0x600 load address 0x080001cc
+                0x20000000                . = ALIGN (0x8)
+                [!provide]                PROVIDE (end = .)
+                [!provide]                PROVIDE (_end = .)
+                0x20000200                . = (. + _Min_Heap_Size)
+ *fill*         0x20000000      0x200 
+                0x20000600                . = (. + _Min_Stack_Size)
+ *fill*         0x20000200      0x400 
+                0x20000600                . = ALIGN (0x8)
+
+/DISCARD/
+ libc.a(*)
+ libm.a(*)
+ libgcc.a(*)
+
+.ARM.attributes
+                0x00000000       0x2b
+ *(.ARM.attributes)
+ .ARM.attributes
+                0x00000000       0x2d C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .ARM.attributes
+                0x0000002d       0x2d C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .ARM.attributes
+                0x0000005a       0x21 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+OUTPUT(Bin/firmware.elf elf32-littlearm)
+LOAD linker stubs
+LOAD d:/softwares/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libc.a
+LOAD d:/softwares/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7-m/nofp\libm.a
+LOAD d:/softwares/gcc-arm-none-eabi-10.3-2021.10-win32/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp\libgcc.a
+
+.debug_info     0x00000000      0x40c
+ .debug_info    0x00000000      0x1d0 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_info    0x000001d0      0x21a C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .debug_info    0x000003ea       0x22 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+.debug_abbrev   0x00000000      0x211
+ .debug_abbrev  0x00000000       0xc7 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_abbrev  0x000000c7      0x138 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .debug_abbrev  0x000001ff       0x12 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+.debug_aranges  0x00000000       0x78
+ .debug_aranges
+                0x00000000       0x28 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_aranges
+                0x00000028       0x28 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .debug_aranges
+                0x00000050       0x28 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+.debug_ranges   0x00000000       0x50
+ .debug_ranges  0x00000000       0x18 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_ranges  0x00000018       0x18 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .debug_ranges  0x00000030       0x20 C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+.debug_line     0x00000000      0x377
+ .debug_line    0x00000000      0x13e C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_line    0x0000013e      0x1bc C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+ .debug_line    0x000002fa       0x7d C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+
+.debug_str      0x00000000      0x22b
+ .debug_str     0x00000000      0x174 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+                                0x1a8 (size before relaxing)
+ .debug_str     0x00000174       0x89 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+                                0x1ff (size before relaxing)
+ .debug_str     0x000001fd       0x2e C:\Users\charanz\AppData\Local\Temp\ccmWOE6a.o
+                                 0x44 (size before relaxing)
+
+.comment        0x00000000       0x49
+ .comment       0x00000000       0x49 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+                                 0x4a (size before relaxing)
+ .comment       0x00000049       0x4a C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o
+
+.debug_frame    0x00000000       0xac
+ .debug_frame   0x00000000       0x54 C:\Users\charanz\AppData\Local\Temp\cc6waSbD.o
+ .debug_frame   0x00000054       0x58 C:\Users\charanz\AppData\Local\Temp\cc9IZJip.o

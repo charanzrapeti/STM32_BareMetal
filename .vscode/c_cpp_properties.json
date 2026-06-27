@@ -1,0 +1,19 @@
+{
+  "configurations": [
+    {
+      "name": "STM32",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "${workspaceFolder}/CMSIS/Include",
+        "${workspaceFolder}/CMSIS/Device/ST/STM32F1xx/Include"
+      ],
+      "defines": [
+        "STM32F103xB"
+      ],
+      "compilerPath": "arm-none-eabi-gcc",
+      "cStandard": "c11",
+      "intelliSenseMode": "gcc-arm"
+    }
+  ],
+  "version": 4
+}
