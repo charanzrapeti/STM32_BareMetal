@@ -56,6 +56,7 @@ LDFLAGS = $(MCU) \
 SRCS = \
 $(CORE_SRC)/main.c \
 $(CORE_SRC)/uart.c \
+$(CORE_SRC)/usb_cdc.c \
 $(CORE_SRC)/system_stm32f1xx.c \
 $(STARTUP_DIR)/startup_stm32f103c8tx.s
 
